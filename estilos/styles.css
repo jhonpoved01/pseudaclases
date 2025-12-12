@@ -1,0 +1,156 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background-color: rgba(66, 8, 119, 0.276);
+}
+
+.main{
+    width: 50%;
+    margin: auto;
+    text-align: center;
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(112, 39, 39, 0.84);
+    margin-top: 30px;
+}
+
+.main h1{
+    margin-bottom: 20px;
+    color: rgb(179 30 70);
+}
+
+.main p{
+    margin-bottom: 20px;
+    font-size: 18px;
+    line-height: 1.6;
+    color: #333;
+}
+
+.main p::first-letter{
+    font-size: 200%;
+    font-weight: bold;
+    color: rgb(179 30 70);
+}
+
+.main h2::before{
+    content: "� ";
+    font-size: 24px;
+    margin-bottom: 15px;
+    color: rgba(143, 12, 91, 0.75);
+}
+
+.boton{
+    background-color: rgb(179 30 70);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s ease;
+}
+
+.boton:hover{
+    background-color: rgb(39, 34, 136);
+}
+
+.contenedor {
+    display: flex;
+    gap: 47%;
+    margin-right: 15px;
+}
+
+.datos{
+    background-color: rgba(179, 30, 70, 0.164);
+    padding: 70px;
+    margin: 15px;
+    text-align: center;
+    border-radius: 15px;
+    width: min-content;
+}
+
+.personales{
+    text-align: left;
+    margin-left: 25px;
+    font-size: 30px;
+    line-height: 1.6;
+    
+}
+
+.datoss{
+    font-weight: bold;
+    border: 2px solid #00bfff;
+    outline: none; /* quita el borde azul del navegador */
+    background-color: #fff3cd; /* amarillo suave */
+    outline: none;
+    box-shadow: 0 0 8px rgba(0, 150, 255, 0.6); /* brillo */
+}
+
+.datos input{
+    padding: 8px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+    width: 250px;
+    transition: box-shadow 0.3s ease;
+    margin: 7px;
+}
+
+.guardar{
+    margin-top: 20px;
+    background-color: rgb(39, 34, 136);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-size: 16px;
+    transition: background-color 0.3s ease;
+    box-shadow: 0 0 10px rgba(39, 34, 136, 0.7);
+}
+
+.guardar:hover{
+    background-color: rgb(179 30 70);
+}
+
+.puntoC{
+    background-color: rgba(179, 30, 70, 0.164);
+    padding: 70px;
+    margin: 15px;
+    text-align: center;
+    border-radius: 15px;
+    width: min-content;
+}
+
+.puntoC h2{
+    text-align: left;
+    margin-left: 25px;
+    font-size: 30px;
+    line-height: 1.6;
+}
+
+.puntoC p{
+    font-size: 18px;
+    line-height: 1.6;
+    color: #333;
+    margin-top: 15px;
+}
+
+.click{
+    margin-top: 20px;
+    background-color: rgb(34, 116, 136);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-size: 16px;
+    transition: background-color 0.3s ease;
+    box-shadow: 0 0 10px rgba(70, 61, 232, 0.657);
+}
+
+.click:hover{
+    background-color: rgba(245, 68, 115, 0.878);
+}
